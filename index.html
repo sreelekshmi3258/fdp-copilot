@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professor Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="profile-section">
+            <img src="sree.jpeg" alt="Professor SREELEKSHMI S" class="profile-pic">
+            <h1>Professor SREELEKSHMI S</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" id="overview-link">Overview</a></li>
+                <li><a href="#" id="courses-link">Courses</a></li>
+                <li><a href="#" id="students-link">Students</a></li>
+                <li><a href="#" id="grades-link">Grades</a></li>
+                <li><a href="#" id="announcements-link">Announcements</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="overview" class="active">
+            <h2>Dashboard Overview</h2>
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>Total Courses</h3>
+                    <p id="total-courses">5</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Students</h3>
+                    <p id="total-students">120</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Pending Assignments</h3>
+                    <p id="pending-assignments">8</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Upcoming Deadlines</h3>
+                    <p id="upcoming-deadlines">3</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="courses">
+            <h2>My Courses</h2>
+            <div class="course-list">
+                <div class="course-card">
+                    <h3>Introduction to Computer Science</h3>
+                    <p>CS101 - Fall 2023</p>
+                    <p>Enrolled: 45 students</p>
+                </div>
+                <div class="course-card">
+                    <h3>Data Structures</h3>
+                    <p>CS201 - Fall 2023</p>
+                    <p>Enrolled: 38 students</p>
+                </div>
+                <div class="course-card">
+                    <h3>Algorithms</h3>
+                    <p>CS301 - Fall 2023</p>
+                    <p>Enrolled: 32 students</p>
+                </div>
+                <div class="course-card">
+                    <h3>Web Development</h3>
+                    <p>CS401 - Fall 2023</p>
+                    <p>Enrolled: 28 students</p>
+                </div>
+                <div class="course-card">
+                    <h3>Database Systems</h3>
+                    <p>CS501 - Fall 2023</p>
+                    <p>Enrolled: 25 students</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="students">
+            <h2>Student Management</h2>
+            <div class="student-search">
+                <input type="text" id="student-search-input" placeholder="Search students...">
+                <button id="search-btn">Search</button>
+            </div>
+            <div class="student-list">
+                <div class="student-card">
+                    <h3>John Doe</h3>
+                    <p>Email: john.doe@university.edu</p>
+                    <p>ID: 123456</p>
+                    <p>GPA: 3.8</p>
+                </div>
+                <div class="student-card">
+                    <h3>Jane Smith</h3>
+                    <p>Email: jane.smith@university.edu</p>
+                    <p>ID: 123457</p>
+                    <p>GPA: 3.6</p>
+                </div>
+                <div class="student-card">
+                    <h3>Bob Johnson</h3>
+                    <p>Email: bob.johnson@university.edu</p>
+                    <p>ID: 123458</p>
+                    <p>GPA: 3.9</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="grades">
+            <h2>Grade Book</h2>
+            <div class="grade-filters">
+                <select id="course-select">
+                    <option value="">Select Course</option>
+                    <option value="cs101">CS101</option>
+                    <option value="cs201">CS201</option>
+                    <option value="cs301">CS301</option>
+                    <option value="cs401">CS401</option>
+                    <option value="cs501">CS501</option>
+                </select>
+                <select id="assignment-select">
+                    <option value="">Select Assignment</option>
+                    <option value="hw1">Homework 1</option>
+                    <option value="hw2">Homework 2</option>
+                    <option value="midterm">Midterm Exam</option>
+                    <option value="final">Final Exam</option>
+                </select>
+            </div>
+            <table class="grade-table">
+                <thead>
+                    <tr>
+                        <th>Student Name</th>
+                        <th>Assignment</th>
+                        <th>Grade</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="grade-table-body">
+                    <tr>
+                        <td>John Doe</td>
+                        <td>Homework 1</td>
+                        <td>95</td>
+                        <td>Graded</td>
+                    </tr>
+                    <tr>
+                        <td>Jane Smith</td>
+                        <td>Homework 1</td>
+                        <td>88</td>
+                        <td>Graded</td>
+                    </tr>
+                    <tr>
+                        <td>Bob Johnson</td>
+                        <td>Homework 1</td>
+                        <td>92</td>
+                        <td>Graded</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="announcements">
+            <h2>Announcements</h2>
+            <div class="announcement-form">
+                <h3>Create New Announcement</h3>
+                <input type="text" id="announcement-title" placeholder="Announcement Title">
+                <textarea id="announcement-content" placeholder="Announcement Content"></textarea>
+                <button id="post-announcement-btn">Post Announcement</button>
+            </div>
+            <div class="announcement-list">
+                <div class="announcement-card">
+                    <h3>Welcome to the Semester!</h3>
+                    <p>Welcome to the new semester. Please check the syllabus and course materials.</p>
+                    <small>Posted on: May 1, 2023</small>
+                </div>
+                <div class="announcement-card">
+                    <h3>Midterm Exam Schedule</h3>
+                    <p>The midterm exam will be held on October 15th. Please prepare accordingly.</p>
+                    <small>Posted on: September 20, 2023</small>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
